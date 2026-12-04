@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LEGO.com (2009)</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="site">
+      <header class="header">
+        <img class="logo" src="imagenes/logo.png" alt="LEGO" onclick="ir('home')" />
+
+        <nav class="tabs">
+          <a id="tab-home" onclick="ir('home')"><img src="imagenes/tab-home.png" alt="Home" /></a>
+          <a id="tab-products" onclick="ir('products')"><img src="imagenes/tab-products.png" alt="Products" /></a>
+          <a id="tab-play" onclick="ir('play')"><img src="imagenes/tab-play.png" alt="Play" /></a>
+          <a id="tab-shop" onclick="ir('shop')"><img src="imagenes/tab-shop.png" alt="Shop" /></a>
+        </nav>
+
+        <div class="right">
+          <div class="buscador">
+            <form id="form-buscar" class="search">
+              <input type="text" id="busqueda" aria-label="Buscar" autocomplete="off" />
+              <button type="submit">SEARCH</button>
+              <div id="res"></div>
+            </form>
+            <a class="privacy" onclick="abrirInfo('Privacy')">▸ PRIVACY</a>
+          </div>
+          <div class="lego-id">
+            <a class="region" onclick="abrirRegion()">🇺🇸 CAMBIAR REGIÓN</a>
+            <div class="id">
+              <div class="ic">LEGO<br />ID</div>
+              <div>
+                <a id="reg" onclick="abrirRegistro()">Regístrate</a>
+                <a id="login" onclick="abrirLogin()">Iniciar sesión</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- ================= HOME ================= -->
+      <main id="vista-home" class="vista">
+        <section id="hero">
+          <div id="banner"></div>
+          <aside id="new">
+            <img class="h" src="imagenes/news-header.png" alt="What's new" />
+            <div id="lista-novedades"></div>
+          </aside>
+          <div class="arrows">
+            <button onclick="anterior()" aria-label="Anterior">◀</button>
+            <button onclick="siguiente()" aria-label="Siguiente">▶</button>
+          </div>
+        </section>
+        <div class="dots"></div>
+
+        <section class="cols">
+          <div class="col">
+            <img class="card" src="imagenes/card-products.png" alt="Products" onclick="ir('products')" />
+            <img class="ql-titulo" src="imagenes/ql-products.png" alt="Quick Links" />
+            <ul id="links-products" class="ql p"></ul>
+          </div>
+          <div class="col">
+            <img class="card" src="imagenes/card-play.png" alt="Play" onclick="ir('play')" />
+            <img class="ql-titulo" src="imagenes/ql-play.png" alt="Quick Links" />
+            <ul id="links-play" class="ql l"></ul>
+          </div>
+          <div class="col">
+            <img class="card" src="imagenes/card-shop.png" alt="Shop" onclick="ir('shop')" />
+            <img class="ql-titulo" src="imagenes/ql-shop.png" alt="Quick Links" />
+            <ul id="links-shop" class="ql s"></ul>
+          </div>
+        </section>
+        <img class="studs" src="imagenes/studs.png" alt="" />
+      </main>
+
+      <!-- ================= PRODUCTS ================= -->
+      <main id="vista-products" class="vista">
+        <div class="prod-layout">
+          <section class="prod-main">
+            <div class="prod-barra">
+              <img src="imagenes/products-title.png" alt="Products" />
+              <div class="pager" id="pager-arriba"></div>
+            </div>
+            <img class="studs" src="imagenes/studs.png" alt="" />
+            <div id="grid-productos" class="grid"></div>
+            <div class="prod-barra abajo"><div class="pager" id="pager-abajo"></div></div>
+          </section>
+          <aside class="side">
+            <div class="caja pop">
+              <img src="imagenes/mostpopular-head.png" alt="Most Popular" />
+              <ul id="lista-popular"></ul>
+            </div>
+            <div class="caja jin">
+              <img src="imagenes/justin-head.png" alt="Just In" />
+              <ul id="lista-justin"></ul>
+            </div>
+            <img id="anuncio" class="anuncio" src="" alt="Anuncio" />
+          </aside>
+        </div>
+      </main>
+
+      <!-- ================= PLAY ================= -->
+      <main id="vista-play" class="vista">
+        <div class="play-banner">
+          <div class="play-logo"><span>play</span></div>
+          <nav id="play-menu" class="play-menu"></nav>
+        </div>
+        <div class="play">
+          <div class="pc a">
+            <img src="imagenes/play-join.png" alt="Join the fun" onclick="abrirRegistro()" />
+            <div id="p-talk" class="panel verde"><h4>GAME TALK</h4><div id="game-talk" class="lista"></div><div class="botones"><button onclick="abrirInfo('See all')">SEE ALL</button><button onclick="abrirInfo('My Home')">MI HOME</button></div></div>
+            <div class="panel poll"><h4>MONTHLY POLL</h4><div id="encuesta"></div></div>
+            <div class="panel teal"><h4>PREMIUM GAMES</h4><img src="imagenes/play-premium.png" alt="LEGO Fever" onclick="verJuego('LEGO Fever')" /></div>
+          </div>
+          <div class="pc b">
+            <img id="p-club" src="imagenes/play-club.png" alt="Club online" />
+            <div class="panel teal"><h4>FEATURED GAMES</h4><img src="imagenes/play-featured.png" alt="LEGO Universe" onclick="verJuego('LEGO Universe (beta)')" /></div>
+            <div id="p-finder" class="panel teal"><h4>GAME FINDER</h4><div id="game-finder" class="lista alta"></div><div class="botones"><button onclick="abrirInfo('PC and Video Games')">PC AND VIDEO GAMES</button><button onclick="abrirInfo('The Games Page')">THE GAMES PAGE</button></div></div>
+          </div>
+          <div class="pc c">
+            <div id="p-mln" class="panel mln"><h4>FEATURED MLN USER</h4><img src="imagenes/play-avatar.png" alt="" /><p>megasonic247</p></div>
+            <img src="imagenes/play-network.png" alt="My LEGO Network" onclick="abrirRegistro()" />
+            <div id="p-movies" class="panel teal"><h4>MOVIES</h4><div id="peliculas" class="lista"></div></div>
+          </div>
+        </div>
+        <div class="play-bajo">
+          <img src="imagenes/play-factory.png" alt="Factory" onclick="verJuego('LEGO Factory')" />
+          <img src="imagenes/play-sports.png" alt="Sports" onclick="verJuego('LEGO Sports')" />
+        </div>
+      </main>
+
+      <!-- ================= SHOP ================= -->
+      <main id="vista-shop" class="vista">
+        <div class="shop">
+          <div class="shop-top">
+            <h1>Shop</h1>
+            <div class="shop-links"><a onclick="abrirInfo('Wish list')">▸ WISH LIST</a><a class="or" onclick="abrirInfo('Order status')">▸ ORDER STATUS</a></div>
+          </div>
+          <div class="shop-menu">
+            <div class="ms">
+              <select aria-label="País"><option>Estados Unidos</option><option>Reino Unido</option><option>Canadá</option></select>
+              <select aria-label="Idioma"><option>Español</option><option>English</option></select>
+            </div>
+            <a class="b na" onclick="ir('shop')">HOME</a>
+            <a class="b" onclick="abrirInfo('By Age')">By AGE</a>
+            <a class="b" onclick="abrirInfo('By Theme')">By THEME</a>
+            <a class="b" onclick="abrirInfo('By Category')">By CATEGORY</a>
+            <a class="b" onclick="abrirInfo('By Catalog')">By CATALOG</a>
+            <a class="b" onclick="$('busqueda').focus()">SEARCH</a>
+            <a class="carro" onclick="verCarrito()">🛒<br />CART</a>
+            <div class="chk"><b id="shop-n">0</b> artículos en mi carrito<br /><button onclick="verCarrito()">CHECKOUT ▸</button></div>
+          </div>
+          <img class="shop-banner" src="imagenes/shop-banner.png" alt="Don't miss this golden opportunity" onclick="abrirInfo('Golden opportunity')" />
+
+          <div class="shop-cuerpo">
+            <div class="shop-fila">
+              <div class="flash"><span class="spin"></span></div>
+              <div class="feat"><h3>Shop Features</h3><div id="shop-features"></div></div>
+            </div>
+            <div class="shop-banners">
+              <img src="imagenes/shop-battles.png" alt="LEGO Battles" onclick="abrirInfo('LEGO Battles')" />
+              <img src="imagenes/shop-emails.png" alt="LEGO Shop Emails" onclick="abrirInfo('LEGO Shop Emails')" />
+              <div class="roto">Pueblo del mercado medieval</div>
+            </div>
+            <div class="destacados">
+              <h2>Productos destacados:</h2>
+              <p class="sub">¡Los sets imprescindibles de esta semana!</p>
+              <div id="shop-productos"></div>
+            </div>
+          </div>
+          <div id="shop-pie"></div>
+          <p class="tel" id="shop-tel"></p>
+          <p class="legal-shop" id="shop-legal"></p>
+        </div>
+      </main>
+
+      <!-- ================= ATENCION AL CLIENTE ================= -->
+      <main id="vista-servicio" class="vista">
+        <div class="cs">
+          <img class="cs-titulo" src="imagenes/cs-titulo.png" alt="Customer Service" />
+          <div class="cs-cuerpo">
+            <ul id="cs-menu" class="cs-menu"></ul>
+            <div class="cs-centro">
+              <section class="cs-caja">
+                <h3>¡Bienvenido!</h3>
+                <div class="cs-bienvenida">
+                  <p>Bienvenido al sitio web de Atención al Cliente de LEGO.<br /><br />Para LEGO, brindar un excelente servicio al cliente es una prioridad. ¿Buscas instrucciones de construcción, piezas de repuesto o respuestas a preguntas frecuentes? Usa este sitio para encontrar las respuestas que necesitas.<br /><br />Si necesitas más ayuda, no dudes en contactarnos directamente.</p>
+                  <img src="imagenes/cs-minifig.png" alt="Minifigura de atención al cliente" />
+                </div>
+              </section>
+              <section class="cs-caja">
+                <div id="cs-tarjetas" class="cs-tarjetas"></div>
+              </section>
+            </div>
+            <aside class="cs-contacto">
+              <h3>Contáctanos</h3>
+              <ul id="cs-contacto-lista"></ul>
+              <p>En EE. UU., llámenos gratis al 1-800-838-9647. Nuestro horario de atención es de lunes a viernes de 8:00 a 22:00 y sábados y domingos de 10:00 a 18:00 (hora del este).</p>
+              <p>El horario de soporte técnico de MINDSTORMS es de lunes a viernes de 8:00 a 20:00 (hora del este).</p>
+              <p>Para contactar con el servicio de atención al cliente fuera de EE. UU., <a onclick="abrirInfo('Contacto fuera de EE. UU.')">haga clic aquí.</a></p>
+            </aside>
+          </div>
+        </div>
+      </main>
+
+      <!-- ================= SOBRE NOSOTROS ================= -->
+      <main id="vista-nosotros" class="vista">
+        <div class="ab">
+          <img class="ab-titulo" src="imagenes/about-titulo.png" alt="About Us - Corporate Information" />
+          <div class="ab-cuerpo">
+            <ul id="ab-menu" class="ab-menu"></ul>
+            <div class="ab-centro">
+              <h1>Sobre nosotros</h1>
+              <div class="ab-textos">
+                <p>En las siguientes páginas encontrará mucha información sobre el Grupo LEGO. Entre otras cosas, podrá leer sobre nuestros orígenes, nuestros logros, nuestros principios éticos y nuestra visión de futuro.<br /><br />También puede visitar la Sala de Prensa, donde encontrará comunicados de prensa, una galería de imágenes y descripciones de nuestros nuevos productos.<br /><br />¡Disfrute de la visita!</p>
+                <p>En nuestra nueva revista anual, The Brick, podrá leer mucho más sobre el Grupo LEGO y nuestras actividades en todo el mundo.<br /><br />Puede leer la revista en línea o descargarla <a class="sub" onclick="abrirInfo('The Brick')">aquí.</a><br /><br />También puede solicitar una copia impresa de The Brick enviando un correo electrónico a <a class="sub" onclick="abrirInfo('TheBrick@LEGO.com')">TheBrick@LEGO.com</a> con su nombre, dirección y (opcionalmente) indicando el motivo de su interés en la revista.<br /><br />The Brick se publica en inglés y danés.</p>
+                <img src="imagenes/about-brick.png" alt="The Brick 09" onclick="abrirInfo('The Brick')" />
+              </div>
+            </div>
+          </div>
+          <img class="ab-news" src="imagenes/about-news.png" alt="Company News" />
+          <div class="ab-aviso">No tenemos comunicados de prensa para este idioma. Por favor, redefina su búsqueda.</div>
+        </div>
+      </main>
+
+      <!-- ================= LEGOLAND ================= -->
+      <main id="vista-legoland" class="vista">
+        <div class="ll">
+          <div class="ll-hero">
+            <img src="imagenes/ll-hero.png" alt="LEGOLAND - Heroes Wanted" />
+            <div class="ll-caja">
+              <h4>HEROES WANTED</h4>
+              <p>At LEGOLAND® everyone in the family becomes a hero. There are more than 50 thrilling rides, shows and attractions to choose from. It's what every hero's been waiting for.</p>
+            </div>
+          </div>
+          <div class="ll-parques">
+            <div class="ll-titulos">
+              <h3>LEGOLAND<br />Theme Parks</h3>
+              <h3 class="dc">LEGOLAND<br />Discovery Centre</h3>
+            </div>
+            <div id="ll-lista" class="ll-lista"></div>
+          </div>
+        </div>
+      </main>
+
+      <!-- ================= INDICE DEL SITIO ================= -->
+      <main id="vista-indice" class="vista">
+        <div class="si">
+          <img class="si-titulo" src="imagenes/si-titulo.png" alt="Site Index" />
+          <div id="si-columnas" class="si-columnas"></div>
+          <img class="si-piezas" src="imagenes/si-piezas.png" alt="" />
+        </div>
+      </main>
+
+      <!-- ================= PADRES ================= -->
+      <main id="vista-padres" class="vista">
+        <div class="pa">
+          <div class="pa-cab">
+            <img src="imagenes/pa-titulo.png" alt="Parents" />
+            <nav id="pa-menu" class="pa-menu"></nav>
+          </div>
+          <div class="pa-fila">
+            <div class="pa-principal">
+              <div class="pa-intro">
+                <img src="imagenes/pa-intro.png" alt="" />
+                <p>A medida que tu hijo/a crece, te ofrecemos juguetes que fomentan la creatividad y el desarrollo de la motricidad fina, el juego de roles y la capacidad de resolución de problemas. Visita este sitio web para conocer juguetes y actividades adecuados para cada edad, leer artículos para padres y encontrar ideas de juego con LEGO para tus hijos.</p>
+              </div>
+              <section class="pa-caja">
+                <h3 class="pa-h">THE WHOLE CHILD PRODUCT TIMELINE</h3>
+                <div id="pa-edades" class="pa-edades"></div>
+                <div id="pa-edad" class="pa-edad"></div>
+                <h4 class="pa-comprado">LOS FANS, PADRES Y PERSONAS QUE HACEN REGALOS DE LEGO® ACABA DE COMPRAR:<small>(Para consultar la disponibilidad del producto, visite la tienda LEGO®)</small></h4>
+                <div id="pa-compras" class="pa-compras"></div>
+              </section>
+              <div class="pa-tarjetas">
+                <article class="pa-tarjeta">
+                  <h4 class="fam">FAMILY TOGETHER</h4>
+                  <div class="pa-tc">
+                    <img src="imagenes/pa-family.png" alt="" />
+                    <div><strong>Animación Stop-Motion: Ya no es solo plastilina.</strong><p>Escribe "LEGO®" en el buscador de YouTube y en segundos descubrirás un sinfín de videos de minifiguras LEGO bailando, cantando, salvando el mundo e incluso recitando monólogos. La animación stop-motion con LEGO ha experimentado un auge; gracias a internet, no solo ver, sino también producir y compartir estos videos es cada vez más fácil.</p></div>
+                  </div>
+                  <a class="mas" onclick="abrirInfo('Family Together')">Más… ››</a>
+                </article>
+                <article class="pa-tarjeta">
+                  <h4 class="chi">CHILD DEVELOPMENT</h4>
+                  <div class="pa-tc">
+                    <img src="imagenes/pa-child.png" alt="" />
+                    <div><strong>Más que simples juegos infantiles: Los juguetes favoritos pueden dar pistas sobre la futura elección de carrera.</strong><p>Un nuevo estudio de LEGO® UK revela cómo las preferencias de juego pueden empezar a definir las futuras carreras de los niños desde temprana edad: los arquitectos suelen preferir los juguetes de construcción, las enfermeras las muñecas y los informáticos los videojuegos.</p></div>
+                  </div>
+                  <a class="mas" onclick="abrirInfo('Child Development')">Más información… ››</a>
+                </article>
+              </div>
+            </div>
+            <aside class="pa-lateral">
+              <img src="imagenes/pa-awards.png" alt="Awards" onclick="abrirInfo('Awards')" />
+              <img src="imagenes/pa-deals.png" alt="Shop at Home Deals and Sales" onclick="ir('shop')" />
+              <img src="imagenes/pa-building.png" alt="Building Instructions" onclick="abrirInfo('Building Instructions')" />
+              <div class="pa-panel"><h4>LATEST NEWS</h4><div id="pa-noticias"></div></div>
+              <div class="pa-panel"><h4>MESSAGE BOARDS</h4><ul id="pa-foros"></ul></div>
+            </aside>
+          </div>
+          <div id="pa-pie" class="pa-pie"></div>
+        </div>
+      </main>
+
+      <footer class="footer">
+        <img class="minilogo" src="imagenes/mini-logo.png" alt="LEGO" />
+        <nav id="fnav"></nav>
+        <p id="legal"></p>
+      </footer>
+    </div>
+
+    <a id="cart" onclick="verCarrito()">🛒 Carrito (<span id="cn">0</span>)</a>
+    <div id="modal"><div id="box"></div></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
