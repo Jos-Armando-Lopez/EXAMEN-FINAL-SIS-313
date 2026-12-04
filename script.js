@@ -1,11 +1,11 @@
-//VARIABLES GLOBALES
 let datos = null;
 let carrito = [];
 let pagina = 0;
 let encontrados = [];
 let slideActual = 0;
 let temporizador;
-const VISTAS_EXTRA = ["servicio", "nosotros", "legoland", "indice", "padres"];
+const VISTAS_EXTRA = ["servicio", "nosotros", "legoland", "indice", "padres", "login", "registro", "aviso"];
+let usuario = null;
 
 const $ = (id) => document.getElementById(id);
 const listaNovedades = $("lista-novedades");
@@ -34,6 +34,8 @@ async function cargarDatos() {
   mostrarPlay();
   mostrarShop();
   mostrarExtras();
+  mostrarPieLogin();
+  prepararRegistro();
   mostrarCarrito();
   mostrarVista(location.hash.slice(1));
 }
@@ -533,31 +535,142 @@ document.addEventListener("click", (e) => {
 
 //LEGO ID Y REGION
 function abrirRegistro() {
-  abrirModal(`
-    <h2>Regístrate</h2>
-    <input placeholder="Nombre de usuario" />
-    <input type="password" placeholder="Contraseña" />
-    <button onclick="confirmarRegistro()">Crear LEGO ID</button>
-  `);
+  if (usuario) {
+    abrirModal(`<h2>Ya tienes sesión</h2><p>Estás conectado como <strong>${usuario}</strong>.</p>`);
+    return;
+  }
+  $("rg-error").textContent = "";
+  ir("registro");
 }
 
-function confirmarRegistro() {
-  $("reg").textContent = "¡Bienvenido!";
-  cerrarModal();
+//GET - LISTAS DE FECHA Y MEDIDOR DE CONTRASEÑA (pagina Sign Up)
+function prepararRegistro() {
+  const meses = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
+
+  let dias = `<option value="">-</option>`;
+  for (let d = 1; d <= 31; d++) dias += `<option value="${d}">${d}</option>`;
+  $("rg-dia").innerHTML = dias;
+
+  let mes = `<option value="">-</option>`;
+  meses.forEach((m, i) => (mes += `<option value="${i + 1}">${m}</option>`));
+  $("rg-mes").innerHTML = mes;
+
+  let anios = `<option value="">-</option>`;
+  for (let a = 2009; a >= 1900; a--) anios += `<option value="${a}">${a}</option>`;
+  $("rg-anio").innerHTML = anios;
 }
+
+function nivelPassword(clave) {
+  let puntos = 0;
+  if (clave.length >= 6) puntos++;
+  if (clave.length >= 10) puntos++;
+  if (/[a-z]/.test(clave) && /[A-Z]/.test(clave)) puntos++;
+  if (/\d/.test(clave) && /[^A-Za-z0-9]/.test(clave)) puntos++;
+  return clave === "" ? 0 : Math.max(1, puntos);
+}
+
+$("rg-pass").addEventListener("input", () => {
+  const n = nivelPassword($("rg-pass").value);
+  const barra = $("rg-nivel");
+  barra.style.width = n * 25 + "%";
+  barra.style.background = ["transparent", "#d6291f", "#f08a1c", "#b5d334", "#4aa31a"][n];
+});
+
+//POST - REGISTRARSE (pagina Sign Up)
+$("form-registro").addEventListener("submit", (e) => {
+  e.preventDefault();
+  const nombre = $("rg-user").value.trim();
+  const clave = $("rg-pass").value;
+  const error = $("rg-error");
+  let mensaje = "";
+
+  if (nombre.length < 3) mensaje = "El nombre de usuario debe tener al menos 3 caracteres.";
+  else if (clave.length < 6) mensaje = "La contraseña debe tener al menos 6 caracteres.";
+  else if (clave !== $("rg-pass2").value) mensaje = "Las contraseñas no coinciden.";
+  else if (!$("rg-dia").value || !$("rg-mes").value || !$("rg-anio").value) mensaje = "Selecciona tu fecha de nacimiento completa.";
+  else if (!$("rg-acepto").checked) mensaje = "Debes aceptar los términos de servicio.";
+
+  error.textContent = mensaje;
+  if (mensaje) return;
+
+  usuario = nombre;
+  $("form-registro").reset();
+  $("rg-nivel").style.width = "0";
+  $("reg").textContent = "¡Hola, " + usuario + "!";
+  $("login").textContent = "Cerrar sesión";
+  ir("home");
+  abrirModal(`<h2>¡Bienvenido, ${nombre}!</h2><p>Tu LEGO ID se creó correctamente (simulado).</p>`);
+});
 
 function abrirLogin() {
-  abrirModal(`
-    <h2>Iniciar sesión</h2>
-    <input placeholder="LEGO ID" />
-    <input type="password" placeholder="Contraseña" />
-    <button onclick="confirmarLogin()">Entrar</button>
-  `);
+  if (usuario) {
+    cerrarSesion();
+    return;
+  }
+  $("lg-error").textContent = "";
+  ir("login");
 }
 
-function confirmarLogin() {
+//POST - INICIAR SESION (pagina Sign In)
+$("form-login").addEventListener("submit", (e) => {
+  e.preventDefault();
+  const nombre = $("lg-user").value.trim();
+  const clave = $("lg-pass").value;
+
+  if (nombre === "" || clave === "") {
+    $("lg-error").textContent = "Escribe tu nombre de usuario y tu contraseña.";
+    return;
+  }
+
+  usuario = nombre;
+  $("form-login").reset();
+  $("lg-error").textContent = "";
+  $("reg").textContent = "¡Hola, " + usuario + "!";
   $("login").textContent = "Cerrar sesión";
-  cerrarModal();
+  ir("home");
+});
+
+function cerrarSesion() {
+  usuario = null;
+  $("reg").textContent = "Regístrate";
+  $("login").textContent = "Iniciar sesión";
+  abrirModal(`<h2>Sesión cerrada</h2><p>Has cerrado sesión correctamente.</p>`);
+}
+
+function olvidoPass() {
+  const nombre = $("lg-user").value.trim();
+  if (nombre === "") {
+    $("lg-error").textContent = "Escribe tu nombre de usuario arriba y vuelve a hacer clic.";
+    return;
+  }
+  abrirModal(`<h2>Contraseña</h2><p>Enviamos las instrucciones para restablecer la contraseña de <strong>${nombre}</strong> (simulado).</p>`);
+}
+
+//GET - PIE DE LA PAGINA SIGN IN (5 columnas)
+function mostrarPieLogin() {
+  const cols = [
+    ["Customer Service", ["Partes faltantes", "Instrucciones de construcción", "Contáctanos", "Retirada de productos"]],
+    ["About Us", ["Información de la empresa", "Empleos", "Información legal", "Presionar"]],
+    ["Parents", ["Buscador de regalos", "Seguridad en línea", "Desarrollo infantil", "Premios"]],
+    ["Educators", ["Sitio web de LEGO Education", "Productos LEGO Education"]],
+    ["LEGOLAND", ["DE", "DK", "EE. UU", "Reino Unido"]],
+  ];
+  const destinos = { "Customer Service": "servicio", "About Us": "nosotros", Parents: "padres", LEGOLAND: "legoland" };
+
+  let html = "";
+  cols.forEach((c) => {
+    let li = "";
+    c[1].forEach((t) => {
+      li += `<li><a onclick="abrirInfo('${t}')">${t}</a></li>`;
+    });
+    const destino = destinos[c[0]];
+    const titulo = destino ? `<a onclick="ir('${destino}')">${c[0]}</a>` : c[0];
+    html += `<div><h4>${titulo}</h4><ul>${li}</ul></div>`;
+  });
+
+  html += `<p class="lg-legal"><a class="rojo" onclick="abrirInfo('Privacy')">Política de privacidad</a><span>Cookies</span><span>Condiciones de uso</span><span>Localizador de tiendas</span></p>`;
+  $("lg-pie").innerHTML = html;
+  $("rg-pie").innerHTML = html;
 }
 
 function abrirRegion() {
@@ -579,6 +692,7 @@ function mostrarExtras() {
   mostrarLegoland(e.legoland);
   mostrarIndice(e.indice);
   mostrarPadres(e.padres);
+  mostrarAviso(e.aviso);
 }
 
 //Un destino puede ser una vista ("v:padres"), un producto ("p:bionicle") o vacío (aviso)
@@ -745,4 +859,31 @@ function verEdad(i) {
     </div>
     <img src="imagenes/pa-bebe.png" alt="" />
   `;
+}
+
+//GET - AVISO LEGAL (menu de Sobre nosotros con submenu abierto + terminos)
+function mostrarAviso(a) {
+  let menu = "";
+  datos.extras.nosotros.menu.forEach((m, i) => {
+    if (m[0] === "Responsabilidad Corporativa") {
+      let sub = "";
+      a.submenu.forEach((x) => {
+        const activo = x[1] === "v:aviso" ? "on" : "";
+        const flecha = x[2] ? "flecha" : "";
+        sub += `<li class="${activo} ${flecha}"><a onclick="abrirDestino('${x[1]}', '${x[0]}')">${x[0]}</a></li>`;
+      });
+      menu += `<li class="abierto"><a onclick="abrirDestino('${m[1]}', '${m[0]}')">${m[0]}</a><ul class="ab-sub">${sub}</ul></li>`;
+    } else {
+      menu += `<li class="${i === 0 ? "on" : ""}"><a onclick="abrirDestino('${m[1]}', '${m[0]}')">${m[0]}</a></li>`;
+    }
+  });
+  $("av-menu").innerHTML = menu;
+  $("av-titulo").textContent = a.titulo;
+
+  let html = `<p class="av-links"><a onclick="abrirInfo('Privacy')">${a.enlaces[0]}</a><br /><a onclick="abrirInfo('Fairplay')">${a.enlaces[1]}</a></p>`;
+  a.intro.forEach((p) => (html += `<p>${p}</p>`));
+  html += `<h3>${a.subtitulo}</h3>`;
+  a.terminos.forEach((p) => (html += `<p>${p}</p>`));
+  html += `<h3>${a.cierre}</h3><p>${a.copyright[0]}<br />${a.copyright[1]}</p>`;
+  $("av-texto").innerHTML = html;
 }

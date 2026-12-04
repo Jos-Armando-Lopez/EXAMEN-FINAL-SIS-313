@@ -1,1140 +1,1205 @@
 {
- "tabs": [
-  {
-   "id": "products",
-   "label": "PRODUCTS",
-   "icon": "🧱",
-   "cls": "t-p"
-  },
-  {
-   "id": "play",
-   "label": "PLAY",
-   "icon": "😀",
-   "cls": "t-l"
-  },
-  {
-   "id": "shop",
-   "label": "SHOP",
-   "icon": "🛒",
-   "cls": "t-s"
-  }
- ],
- "news": [
-  {
-   "id": "n1",
-   "title": "Policía Espacial LEGO®",
-   "text": "¡No te pierdas las increíbles animaciones de los productos!",
-   "price": 29.99,
-   "clave": "policía",
-   "imagen": "imagenes/thumb-n1.png"
-  },
-  {
-   "id": "n2",
-   "title": "LEGO® City",
-   "text": "¡Es hora de una puesta a punto en el taller!",
-   "price": 19.99,
-   "clave": "city",
-   "imagen": "imagenes/thumb-n2.png"
-  },
-  {
-   "id": "n3",
-   "title": "INSTITUTO DE APRENDIZAJE",
-   "text": "Definiendo la creatividad sistemática",
-   "price": 49.99,
-   "clave": "aprendizaje",
-   "imagen": "imagenes/thumb-n3.png"
-  },
-  {
-   "id": "n4",
-   "title": "LEGO® Architecture",
-   "text": "Edificios famosos en ladrillos",
-   "price": 34.99,
-   "clave": "architecture",
-   "imagen": ""
-  }
- ],
- "cols": [
-  {
-   "key": "products",
-   "title": "PRODUCTS",
-   "links": [
-    "BIONICLE",
-    "Policía espacial de LEGO",
-    "LEGO Indiana Jones",
-    "Fábrica LEGO"
-   ],
-   "imagen": "imagenes/card-products.png",
-   "titulo_links": "imagenes/ql-products.png",
-   "lema": "¡Descubre todos los sets LEGO!"
-  },
-  {
-   "key": "play",
-   "title": "PLAY",
-   "links": [
-    "Mi red LEGO",
-    "Revista gratuita del Club LEGO",
-    "Foros de mensajes",
-    "Universo LEGO"
-   ],
-   "imagen": "imagenes/card-play.png",
-   "titulo_links": "imagenes/ql-play.png",
-   "lema": "Juegos, videos y el Club LEGO"
-  },
-  {
-   "key": "shop",
-   "title": "SHOP",
-   "links": [
-    "Comprar en línea",
-    "Novedades en la tienda",
-    "Ofertas y promociones",
-    "Localizador de tiendas"
-   ],
-   "imagen": "imagenes/card-shop.png",
-   "titulo_links": "imagenes/ql-shop.png",
-   "lema": "Compra en línea los últimos sets"
-  }
- ],
- "footer": [
-  "Atención al cliente",
-  "Sobre nosotros",
-  "Educadores",
-  "Padres",
-  "LEGOLAND",
-  "Índice del sitio",
-  "Aviso legal"
- ],
- "legal": "LEGO, el logotipo de LEGO, DUPLO, BIONICLE, MINDSTORMS, los logotipos de BELVILLE, KNIGHTS' KINGDOM y EXO-FORCE, las configuraciones de ladrillos y conectores, y la minifigura son marcas comerciales del Grupo LEGO. © 2009 El Grupo LEGO. Sitio de recreación con fines educativos.",
- "productos": [
-  {
-   "anuncio": "ad-universe.png",
-   "items": [
+  "tabs": [
     {
-     "id": "duplo",
-     "nombre": "Duplo",
-     "img": "prod-duplo.png"
+      "id": "products",
+      "label": "PRODUCTS",
+      "icon": "🧱",
+      "cls": "t-p"
     },
     {
-     "id": "factory",
-     "nombre": "Factory",
-     "img": "prod-factory.png"
+      "id": "play",
+      "label": "PLAY",
+      "icon": "😀",
+      "cls": "t-l"
     },
     {
-     "id": "mindstorms",
-     "nombre": "Mindstorms",
-     "img": "prod-mindstorms.png"
-    },
-    {
-     "id": "technic",
-     "nombre": "Technic",
-     "img": "prod-technic.png"
-    },
-    {
-     "id": "bricks",
-     "nombre": "Bricks & More",
-     "img": "prod-bricks.png"
-    },
-    {
-     "id": "mars",
-     "nombre": "Mars Mission",
-     "img": "prod-mars.png"
-    },
-    {
-     "id": "power-functions",
-     "nombre": "Power Functions",
-     "img": "prod-power-functions.png"
-    },
-    {
-     "id": "exo-force",
-     "nombre": "Exo-Force",
-     "img": "prod-exo-force.png"
-    },
-    {
-     "id": "belville",
-     "nombre": "Belville",
-     "img": "prod-belville.png"
-    },
-    {
-     "id": "thomas",
-     "nombre": "Thomas & Friends",
-     "img": "prod-thomas.png"
-    },
-    {
-     "id": "bob",
-     "nombre": "Bob the Builder",
-     "img": "prod-bob.png"
-    },
-    {
-     "id": "premium-games",
-     "nombre": "LEGO Premium Games",
-     "img": "prod-premium-games.png"
-    },
-    {
-     "id": "lifestyle",
-     "nombre": "Lifestyle",
-     "img": "prod-lifestyle.png"
-    },
-    {
-     "id": "lego-wear",
-     "nombre": "LEGO Wear",
-     "img": "prod-lego-wear.png"
+      "id": "shop",
+      "label": "SHOP",
+      "icon": "🛒",
+      "cls": "t-s"
     }
-   ]
-  },
-  {
-   "anuncio": "ad-network.png",
-   "items": [
+  ],
+  "news": [
     {
-     "id": "bionicle",
-     "nombre": "Bionicle",
-     "img": "prod-bionicle.png"
+      "id": "n1",
+      "title": "Policía Espacial LEGO®",
+      "text": "¡No te pierdas las increíbles animaciones de los productos!",
+      "price": 29.99,
+      "clave": "policía",
+      "imagen": "imagenes/thumb-n1.png"
     },
     {
-     "id": "space-police",
-     "nombre": "Space Police",
-     "img": "prod-space-police.png"
+      "id": "n2",
+      "title": "LEGO® City",
+      "text": "¡Es hora de una puesta a punto en el taller!",
+      "price": 19.99,
+      "clave": "city",
+      "imagen": "imagenes/thumb-n2.png"
     },
     {
-     "id": "power-miners",
-     "nombre": "Power Miners",
-     "img": "prod-power-miners.png"
+      "id": "n3",
+      "title": "INSTITUTO DE APRENDIZAJE",
+      "text": "Definiendo la creatividad sistemática",
+      "price": 49.99,
+      "clave": "aprendizaje",
+      "imagen": "imagenes/thumb-n3.png"
     },
     {
-     "id": "star-wars",
-     "nombre": "Star Wars",
-     "img": "prod-star-wars.png"
-    },
-    {
-     "id": "city",
-     "nombre": "City",
-     "img": "prod-city.png"
-    },
-    {
-     "id": "indiana-jones",
-     "nombre": "Indiana Jones",
-     "img": "prod-indiana-jones.png"
-    },
-    {
-     "id": "racers",
-     "nombre": "Racers",
-     "img": "prod-racers.png"
-    },
-    {
-     "id": "pirates",
-     "nombre": "Pirates",
-     "img": "prod-pirates.png"
-    },
-    {
-     "id": "agents",
-     "nombre": "Agents",
-     "img": "prod-agents.png"
-    },
-    {
-     "id": "castle",
-     "nombre": "Castle",
-     "img": "prod-castle.png"
-    },
-    {
-     "id": "universe",
-     "nombre": "LEGO Universe",
-     "img": "prod-universe.png"
-    },
-    {
-     "id": "architecture",
-     "nombre": "Architecture",
-     "img": "prod-architecture.png"
-    },
-    {
-     "id": "creator",
-     "nombre": "Creator",
-     "img": "prod-creator.png"
-    },
-    {
-     "id": "spongebob",
-     "nombre": "SpongeBob SquarePants",
-     "img": "prod-spongebob.png"
-    },
-    {
-     "id": "more-products",
-     "nombre": "More Products",
-     "img": "prod-more-products.png"
+      "id": "n4",
+      "title": "LEGO® Architecture",
+      "text": "Edificios famosos en ladrillos",
+      "price": 34.99,
+      "clave": "architecture",
+      "imagen": ""
     }
-   ]
-  }
- ],
- "popular": [
-  [
-   "BIONICLE",
-   "bionicle"
   ],
-  [
-   "STAR WARS",
-   "star-wars"
-  ],
-  [
-   "POLICÍA ESPACIAL",
-   "space-police"
-  ],
-  [
-   "POWER MINERS",
-   "power-miners"
-  ],
-  [
-   "CIUDAD",
-   "city"
-  ],
-  [
-   "CORREDORES",
-   "racers"
-  ],
-  [
-   "CASTILLO",
-   "castle"
-  ]
- ],
- "justin": [
-  [
-   "La recompensa de Brickbeard",
-   "pirates"
-  ],
-  [
-   "Cargador frontal",
-   "city"
-  ],
-  [
-   "Quad Bike",
-   "creator"
-  ],
-  [
-   "Vuelo en ala volante",
-   "creator"
-  ],
-  [
-   "Grúa sobre orugas",
-   "city"
-  ],
-  [
-   "Wing Jumper",
-   "creator"
-  ],
-  [
-   "Tarix",
-   "bionicle"
-  ]
- ],
- "enlaces": {
-  "BIONICLE": [
-   "products",
-   "bionicle"
-  ],
-  "Policía espacial de LEGO": [
-   "products",
-   "space-police"
-  ],
-  "LEGO Indiana Jones": [
-   "products",
-   "indiana-jones"
-  ],
-  "Fábrica LEGO": [
-   "products",
-   "factory"
-  ],
-  "Mi red LEGO": [
-   "play"
-  ],
-  "Revista gratuita del Club LEGO": [
-   "play"
-  ],
-  "Foros de mensajes": [
-   "play"
-  ],
-  "Universo LEGO": [
-   "products",
-   "universe"
-  ],
-  "Comprar en línea": [
-   "shop"
-  ],
-  "Novedades en la tienda": [
-   "shop"
-  ],
-  "Ofertas y promociones": [
-   "shop"
-  ],
-  "Localizador de tiendas": [
-   "servicio"
-  ]
- },
- "play": {
-  "talk": [
-   [
-    "INSTRUCCIONES DE WORLD BUILDER 2...",
-    "josiahsmith2001",
-    "07 jul 1:45"
-   ],
-   [
-    "GAME8 CAFE",
-    "brickmaster7946",
-    "17 de junio, 6:23"
-   ],
-   [
-    "NECESITO AYUDA CON LEGO AGENT...",
-    "sbmlljn",
-    "09 Jun 8:30"
-   ],
-   [
-    "CÓDIGOS DE JUEGO DE CONSTRUCCIÓN",
-    "Conner7000",
-    "09 Jun 8:34"
-   ]
-  ],
-  "juegos": [
-   [
-    "Acción",
-    [
-     "La búsqueda de R2-D2",
-     "BIONICLE: Glatorian Arena",
-     "Cave Convoy",
-     "Cohete de roca",
-     "Guardia Costera de LEGO City",
-     "Persecución policial de la ciudad",
-     "Misiones de agentes: 1-5",
-     "La aventura de Indiana Jones",
-     "Conflicto de Cristales Alienígenas",
-     "Batalla del Castillo",
-     "LEGO City",
-     "Tiny Turbos",
-     "La oriatura del Krusty Krab",
-     "Duelo definitivo de saltos de luz",
-     "Desafío del camión de bomberos"
-    ]
-   ],
-   [
-    "Rompecabezas",
-    [
-     "Turbo Tracks",
-     "LEGO City",
-     "Junkbot Undercover",
-     "Junkbot",
-     "World Builder 2"
-    ]
-   ],
-   [
-    "Exclusivo",
-    [
-     "LEGO Universe (beta)",
-     "Juegos de franquicia CITY"
-    ]
-   ]
-  ],
-  "peliculas": [
-   [
-    "¡LEGO® Club TV visita una reunión del Club LEGO!",
-    "movie1.png"
-   ],
-   [
-    "¡Vamos, MiniMan vamos!",
-    "movie2.png"
-   ],
-   [
-    "EXO-FORCE 2007: Batalla en la Ciudad Dorada",
-    "movie3.png"
-   ]
-  ],
-  "encuesta": {
-   "pregunta": "¿Cuál es tu juego favorito?",
-   "opciones": [
-    "Sesión de bolsitas de EXO-FORCE",
-    "BIONICLE Hotaki",
-    "Trincheras del Tesoro"
-   ]
-  }
- },
- "shop": {
-  "features": [
-   [
-    "¿Qué está de moda ahora? ¡",
-    "Descubre nuestros 25 productos más vendidos!"
-   ],
-   [
-    "Novedades: ¡",
-    "Compra los últimos sets de LEGO!"
-   ],
-   [
-    "¡Ofertas y descuentos",
-    "! ¡Ahorra hasta un 50% o más cada día!"
-   ],
-   [
-    "Las tarjetas de regalo",
-    "siempre son el regalo perfecto."
-   ],
-   [
-    "Catálogo en línea",
-    "¡Consulta nuestro catálogo en línea!"
-   ],
-   [
-    "Solicita un catálogo.",
-    ""
-   ]
-  ],
-  "productos": [
-   {
-    "id": "s1",
-    "nombre": "Space Truck Getaway",
-    "badge": "NEW!",
-    "precio": 29.99,
-    "nro": "5972",
-    "edades": "7-14 años",
-    "piezas": 282,
-    "img": "shop-p1.png"
-   },
-   {
-    "id": "s2",
-    "nombre": "Defensa del puente levadizo",
-    "badge": "NEW!",
-    "precio": 39.99,
-    "nro": "7079",
-    "edades": "7-14 años",
-    "piezas": 335,
-    "img": "shop-p2.png"
-   },
-   {
-    "id": "s3",
-    "nombre": "Tren de carga Deluxe",
-    "badge": "HARD TO FIND",
-    "precio": 149.99,
-    "nro": "7898",
-    "edades": "6-12 años",
-    "piezas": 856,
-    "img": "shop-p3.png"
-   },
-   {
-    "id": "s4",
-    "nombre": "Street Extreme",
-    "badge": "NEW!",
-    "precio": 69.99,
-    "nro": "8186",
-    "edades": "7-12 años",
-    "piezas": 757,
-    "img": "shop-p4.png"
-   },
-   {
-    "id": "s5",
-    "nombre": "Sistema de construcción de letras LEGO®",
-    "badge": "NEW!",
-    "precio": 19.99,
-    "nro": "852522",
-    "edades": "6+",
-    "piezas": 179,
-    "img": "shop-p5.png"
-   }
-  ],
-  "pie": [
-   [
-    "SERVICIO AL CLIENTE",
-    "Contáctanos",
-    "Tiendas LEGO",
-    "Índice del sitio de la tienda"
-   ],
-   [
-    "Política de precios",
-    "Política de devoluciones",
-    "Política de privacidad"
-   ],
-   [
-    "Envío y manipulación",
-    "Métodos de pago",
-    "Seguridad de compras"
-   ],
-   [
-    "Solicitar catálogo",
-    "Su satisfacción",
-    "Programa de afiliados",
-    "Calificaciones y reseñas de clientes"
-   ]
-  ],
-  "telefono": "¿Prefiere comprar por teléfono? En inglés, llame al 800-453-4652; en francés, llame al 877-518-5346.",
-  "legal": "LEGO, LEGOLAND, BELVILLE, BIONICLE, BLOCK-O-DILE, CLIKITS, DUPLO, EXO-FORCE, KNIGHTS KINGDOM, MINDSTORMS, QUATRO, ROBOTICS INVENTION SYSTEM son marcas comerciales del Grupo LEGO. © 2009 El Grupo LEGO. © 2009 Lucasfilm Ltd. & TM. Todos los derechos reservados. Debe tener 18 años o más para comprar en línea."
- },
- "playmenu": [
-  [
-   "HOME",
-   "top"
-  ],
-  [
-   "GAMES",
-   "p-finder"
-  ],
-  [
-   "COMICS & MOVIES",
-   "p-movies"
-  ],
-  [
-   "DOWNLOADS",
-   "info"
-  ],
-  [
-   "MESSAGE BOARDS",
-   "p-talk"
-  ],
-  [
-   "CLUB PAGE CENTRAL",
-   "p-mln"
-  ],
-  [
-   "LEGO CLUB",
-   "p-club"
-  ]
- ],
- "extras": {
-  "enlaces": {
-   "Atención al cliente": "servicio",
-   "Sobre nosotros": "nosotros",
-   "Padres": "padres",
-   "LEGOLAND": "legoland",
-   "Índice del sitio": "indice"
-  },
-  "servicio": {
-   "menu": [
-    [
-     "Inicio",
-     "v:servicio"
-    ],
-    [
-     "Instrucciones de construcción",
-     ""
-    ],
-    [
-     "Piezas de repuesto",
-     ""
-    ],
-    [
-     "Contáctanos",
-     ""
-    ],
-    [
-     "Temas de ayuda",
-     ""
-    ],
-    [
-     "Soporte para compras en línea",
-     ""
-    ],
-    [
-     "Suscripciones por correo electrónico",
-     ""
-    ],
-    [
-     "Localizador de tiendas",
-     ""
-    ],
-    [
-     "Retirada de productos",
-     ""
-    ],
-    [
-     "Encuesta",
-     ""
-    ]
-   ],
-   "tarjetas": [
-    [
-     "Piezas de repuesto",
-     "Solicite las piezas de repuesto que falten.",
-     "cs-repuesto.png"
-    ],
-    [
-     "Instrucciones de construcción",
-     "Descargue las instrucciones de construcción de reemplazo.",
-     "cs-instrucciones.png"
-    ],
-    [
-     "Temas de ayuda",
-     "Encuentre respuestas a las preguntas más frecuentes.",
-     "cs-ayuda.png"
-    ],
-    [
-     "Soporte para compras",
-     "Soporte para compradores en línea de LEGO.com.",
-     "cs-compras.png"
-    ]
-   ],
-   "contacto": [
-    [
-     "@",
-     "Correo electrónico"
-    ],
-    [
-     "☎",
-     "Teléfono"
-    ],
-    [
-     "✉",
-     "Escribir"
-    ]
-   ]
-  },
-  "nosotros": {
-   "menu": [
-    [
-     "Sobre nosotros",
-     "v:nosotros"
-    ],
-    [
-     "El Grupo LEGO",
-     ""
-    ],
-    [
-     "Juego para toda la vida",
-     ""
-    ],
-    [
-     "Datos y cifras",
-     ""
-    ],
-    [
-     "Responsabilidad Corporativa",
-     ""
-    ],
-    [
-     "Sala de prensa",
-     ""
-    ],
-    [
-     "Visitas",
-     ""
-    ],
-    [
-     "Programas",
-     ""
-    ],
-    [
-     "Empleos",
-     ""
-    ],
-    [
-     "Versión danesa",
-     ""
-    ]
-   ]
-  },
-  "legoland": {
-   "parques": [
-    [
-     "DENMARK",
-     "LEGOLAND Billund",
-     "ll-park1.png",
-     "verde"
-    ],
-    [
-     "UNITED KINGDOM",
-     "LEGOLAND Windsor",
-     "ll-park2.png",
-     "rosa"
-    ],
-    [
-     "UNITED STATES",
-     "LEGOLAND California",
-     "ll-park3.png",
-     "azul"
-    ],
-    [
-     "GERMANY",
-     "LEGOLAND Deutschland",
-     "ll-park4.png",
-     "amarillo"
-    ],
-    [
-     "LEGOLAND Discovery Centre",
-     "LEGOLAND Discovery Centre",
-     "ll-park5.png",
-     "morado"
-    ]
-   ]
-  },
-  "indice": {
-   "columnas": [
-    [
-     {
-      "titulo": "Sobre nosotros",
-      "items": [
-       [
-        "Sobre nosotros",
-        "v:nosotros"
-       ],
-       [
-        "Marca",
-        ""
-       ],
-       [
-        "Eventos",
-        ""
-       ],
-       [
-        "Datos y cifras",
-        ""
-       ],
-       [
-        "Historial",
-        ""
-       ],
-       [
-        "Empleos y carreras",
-        ""
-       ],
-       [
-        "Aviso legal",
-        ""
-       ],
-       [
-        "Juego para toda la vida",
-        ""
-       ],
-       [
-        "Comunicados de prensa",
-        ""
-       ],
-       [
-        "Política de privacidad",
-        ""
-       ],
-       [
-        "Juego serio",
-        ""
-       ],
-       [
-        "Servicio",
-        ""
-       ],
-       [
-        "Instituto de Aprendizaje",
-        "v:padres"
-       ]
-      ]
-     },
-     {
-      "titulo": "Educación",
-      "items": [
-       [
-        "Preescolar",
-        ""
-       ],
-       [
-        "Máquinas y mecanismos",
-        ""
-       ],
-       [
-        "LEGO Mindstorms para escuelas",
-        ""
-       ]
-      ]
-     },
-     {
-      "titulo": "Padres",
-      "items": [
-       [
-        "Productos por edad",
-        "v:padres"
-       ],
-       [
-        "LEGO Play Ideas",
-        ""
-       ],
-       [
-        "Características",
-        ""
-       ]
-      ]
-     }
-    ],
-    [
-     {
-      "titulo": "Productos",
-      "dos": true,
-      "items": [
-       [
-        "Agentes",
-        "p:agents"
-       ],
-       [
-        "Arquitectura",
-        "p:architecture"
-       ],
-       [
-        "BELVILLE",
-        "p:belville"
-       ],
-       [
+  "cols": [
+    {
+      "key": "products",
+      "title": "PRODUCTS",
+      "links": [
         "BIONICLE",
-        "p:bionicle"
-       ],
-       [
-        "Bob el Constructor",
-        "p:bob"
-       ],
-       [
-        "LADRILLOS Y MÁS",
-        "p:bricks"
-       ],
-       [
-        "CASTILLO",
-        "p:castle"
-       ],
-       [
-        "CIUDAD",
-        "p:city"
-       ],
-       [
-        "CREATOR",
-        "p:creator"
-       ],
-       [
-        "DUPLO",
-        "p:duplo"
-       ],
-       [
-        "EXOFORCE",
-        "p:exo-force"
-       ],
-       [
-        "FÁBRICA",
-        "p:factory"
-       ],
-       [
-        "INDIANA JONES",
-        "p:indiana-jones"
-       ],
-       [
-        "LEGO WEAR",
-        "p:lego-wear"
-       ],
-       [
-        "ESTILO DE VIDA",
-        "p:lifestyle"
-       ],
-       [
-        "MARSMISSION",
-        "p:mars"
-       ],
-       [
-        "MINDSTORMS",
-        "p:mindstorms"
-       ],
-       [
-        "PIRATAS",
-        "p:pirates"
-       ],
-       [
-        "Funciones de Power Functions",
-        "p:power-functions"
-       ],
-       [
-        "Power Miners",
-        "p:power-miners"
-       ],
-       [
-        "JUEGOS PREMIUM",
-        "p:premium-games"
-       ],
-       [
-        "CORREDORES",
-        "p:racers"
-       ],
-       [
-        "Espacio",
-        "p:space-police"
-       ],
-       [
-        "BOB ESPONJA",
-        "p:spongebob"
-       ],
-       [
-        "STAR WARS",
-        "p:star-wars"
-       ],
-       [
-        "TÉCNICA",
-        "p:technic"
-       ],
-       [
-        "Thomas y sus amigos",
-        "p:thomas"
-       ],
-       [
-        "UNIVERSO",
-        "p:universe"
-       ]
-      ]
-     }
-    ],
-    [
-     {
-      "titulo": "Estilo de vida",
-      "items": [
-       [
-        "Bolsas",
-        "p:lifestyle"
-       ],
-       [
-        "Libros",
-        "p:lifestyle"
-       ],
-       [
-        "Relojes",
-        "p:lifestyle"
-       ],
-       [
-        "Desgaste",
-        "p:lego-wear"
-       ]
-      ]
-     },
-     {
-      "titulo": "Reproducir",
-      "items": [
-       [
-        "Club LEGO",
-        "v:play"
-       ],
-       [
-        "Juegos",
-        "v:play"
-       ],
-       [
+        "Policía espacial de LEGO",
+        "LEGO Indiana Jones",
+        "Fábrica LEGO"
+      ],
+      "imagen": "imagenes/card-products.png",
+      "titulo_links": "imagenes/ql-products.png",
+      "lema": "¡Descubre todos los sets LEGO!"
+    },
+    {
+      "key": "play",
+      "title": "PLAY",
+      "links": [
+        "Mi red LEGO",
+        "Revista gratuita del Club LEGO",
         "Foros de mensajes",
-        "v:play"
-       ]
-      ]
-     },
-     {
-      "titulo": "LEGOLAND",
+        "Universo LEGO"
+      ],
+      "imagen": "imagenes/card-play.png",
+      "titulo_links": "imagenes/ql-play.png",
+      "lema": "Juegos, videos y el Club LEGO"
+    },
+    {
+      "key": "shop",
+      "title": "SHOP",
+      "links": [
+        "Comprar en línea",
+        "Novedades en la tienda",
+        "Ofertas y promociones",
+        "Localizador de tiendas"
+      ],
+      "imagen": "imagenes/card-shop.png",
+      "titulo_links": "imagenes/ql-shop.png",
+      "lema": "Compra en línea los últimos sets"
+    }
+  ],
+  "footer": [
+    "Atención al cliente",
+    "Sobre nosotros",
+    "Educadores",
+    "Padres",
+    "LEGOLAND",
+    "Índice del sitio",
+    "Aviso legal"
+  ],
+  "legal": "LEGO, el logotipo de LEGO, DUPLO, BIONICLE, MINDSTORMS, los logotipos de BELVILLE, KNIGHTS' KINGDOM y EXO-FORCE, las configuraciones de ladrillos y conectores, y la minifigura son marcas comerciales del Grupo LEGO. © 2009 El Grupo LEGO. Sitio de recreación con fines educativos.",
+  "productos": [
+    {
+      "anuncio": "ad-universe.png",
       "items": [
-       [
-        "Parques LEGOLAND",
-        "v:legoland"
-       ]
+        {
+          "id": "duplo",
+          "nombre": "Duplo",
+          "img": "prod-duplo.png"
+        },
+        {
+          "id": "factory",
+          "nombre": "Factory",
+          "img": "prod-factory.png"
+        },
+        {
+          "id": "mindstorms",
+          "nombre": "Mindstorms",
+          "img": "prod-mindstorms.png"
+        },
+        {
+          "id": "technic",
+          "nombre": "Technic",
+          "img": "prod-technic.png"
+        },
+        {
+          "id": "bricks",
+          "nombre": "Bricks & More",
+          "img": "prod-bricks.png"
+        },
+        {
+          "id": "mars",
+          "nombre": "Mars Mission",
+          "img": "prod-mars.png"
+        },
+        {
+          "id": "power-functions",
+          "nombre": "Power Functions",
+          "img": "prod-power-functions.png"
+        },
+        {
+          "id": "exo-force",
+          "nombre": "Exo-Force",
+          "img": "prod-exo-force.png"
+        },
+        {
+          "id": "belville",
+          "nombre": "Belville",
+          "img": "prod-belville.png"
+        },
+        {
+          "id": "thomas",
+          "nombre": "Thomas & Friends",
+          "img": "prod-thomas.png"
+        },
+        {
+          "id": "bob",
+          "nombre": "Bob the Builder",
+          "img": "prod-bob.png"
+        },
+        {
+          "id": "premium-games",
+          "nombre": "LEGO Premium Games",
+          "img": "prod-premium-games.png"
+        },
+        {
+          "id": "lifestyle",
+          "nombre": "Lifestyle",
+          "img": "prod-lifestyle.png"
+        },
+        {
+          "id": "lego-wear",
+          "nombre": "LEGO Wear",
+          "img": "prod-lego-wear.png"
+        }
       ]
-     },
-     {
-      "titulo": "TIENDA",
+    },
+    {
+      "anuncio": "ad-network.png",
       "items": [
-       [
-        "Tienda LEGO en casa",
-        "v:shop"
-       ],
-       [
-        "Índice del sitio de la tienda LEGO",
-        "v:shop"
-       ],
-       [
-        "Tiendas LEGO",
-        ""
-       ]
+        {
+          "id": "bionicle",
+          "nombre": "Bionicle",
+          "img": "prod-bionicle.png"
+        },
+        {
+          "id": "space-police",
+          "nombre": "Space Police",
+          "img": "prod-space-police.png"
+        },
+        {
+          "id": "power-miners",
+          "nombre": "Power Miners",
+          "img": "prod-power-miners.png"
+        },
+        {
+          "id": "star-wars",
+          "nombre": "Star Wars",
+          "img": "prod-star-wars.png"
+        },
+        {
+          "id": "city",
+          "nombre": "City",
+          "img": "prod-city.png"
+        },
+        {
+          "id": "indiana-jones",
+          "nombre": "Indiana Jones",
+          "img": "prod-indiana-jones.png"
+        },
+        {
+          "id": "racers",
+          "nombre": "Racers",
+          "img": "prod-racers.png"
+        },
+        {
+          "id": "pirates",
+          "nombre": "Pirates",
+          "img": "prod-pirates.png"
+        },
+        {
+          "id": "agents",
+          "nombre": "Agents",
+          "img": "prod-agents.png"
+        },
+        {
+          "id": "castle",
+          "nombre": "Castle",
+          "img": "prod-castle.png"
+        },
+        {
+          "id": "universe",
+          "nombre": "LEGO Universe",
+          "img": "prod-universe.png"
+        },
+        {
+          "id": "architecture",
+          "nombre": "Architecture",
+          "img": "prod-architecture.png"
+        },
+        {
+          "id": "creator",
+          "nombre": "Creator",
+          "img": "prod-creator.png"
+        },
+        {
+          "id": "spongebob",
+          "nombre": "SpongeBob SquarePants",
+          "img": "prod-spongebob.png"
+        },
+        {
+          "id": "more-products",
+          "nombre": "More Products",
+          "img": "prod-more-products.png"
+        }
       ]
-     }
+    }
+  ],
+  "popular": [
+    [
+      "BIONICLE",
+      "bionicle"
+    ],
+    [
+      "STAR WARS",
+      "star-wars"
+    ],
+    [
+      "POLICÍA ESPACIAL",
+      "space-police"
+    ],
+    [
+      "POWER MINERS",
+      "power-miners"
+    ],
+    [
+      "CIUDAD",
+      "city"
+    ],
+    [
+      "CORREDORES",
+      "racers"
+    ],
+    [
+      "CASTILLO",
+      "castle"
     ]
-   ]
+  ],
+  "justin": [
+    [
+      "La recompensa de Brickbeard",
+      "pirates"
+    ],
+    [
+      "Cargador frontal",
+      "city"
+    ],
+    [
+      "Quad Bike",
+      "creator"
+    ],
+    [
+      "Vuelo en ala volante",
+      "creator"
+    ],
+    [
+      "Grúa sobre orugas",
+      "city"
+    ],
+    [
+      "Wing Jumper",
+      "creator"
+    ],
+    [
+      "Tarix",
+      "bionicle"
+    ]
+  ],
+  "enlaces": {
+    "BIONICLE": [
+      "products",
+      "bionicle"
+    ],
+    "Policía espacial de LEGO": [
+      "products",
+      "space-police"
+    ],
+    "LEGO Indiana Jones": [
+      "products",
+      "indiana-jones"
+    ],
+    "Fábrica LEGO": [
+      "products",
+      "factory"
+    ],
+    "Mi red LEGO": [
+      "play"
+    ],
+    "Revista gratuita del Club LEGO": [
+      "play"
+    ],
+    "Foros de mensajes": [
+      "play"
+    ],
+    "Universo LEGO": [
+      "products",
+      "universe"
+    ],
+    "Comprar en línea": [
+      "shop"
+    ],
+    "Novedades en la tienda": [
+      "shop"
+    ],
+    "Ofertas y promociones": [
+      "shop"
+    ],
+    "Localizador de tiendas": [
+      "servicio"
+    ]
   },
-  "padres": {
-   "menu": [
+  "play": {
+    "talk": [
+      [
+        "INSTRUCCIONES DE WORLD BUILDER 2...",
+        "josiahsmith2001",
+        "07 jul 1:45"
+      ],
+      [
+        "GAME8 CAFE",
+        "brickmaster7946",
+        "17 de junio, 6:23"
+      ],
+      [
+        "NECESITO AYUDA CON LEGO AGENT...",
+        "sbmlljn",
+        "09 Jun 8:30"
+      ],
+      [
+        "CÓDIGOS DE JUEGO DE CONSTRUCCIÓN",
+        "Conner7000",
+        "09 Jun 8:34"
+      ]
+    ],
+    "juegos": [
+      [
+        "Acción",
+        [
+          "La búsqueda de R2-D2",
+          "BIONICLE: Glatorian Arena",
+          "Cave Convoy",
+          "Cohete de roca",
+          "Guardia Costera de LEGO City",
+          "Persecución policial de la ciudad",
+          "Misiones de agentes: 1-5",
+          "La aventura de Indiana Jones",
+          "Conflicto de Cristales Alienígenas",
+          "Batalla del Castillo",
+          "LEGO City",
+          "Tiny Turbos",
+          "La oriatura del Krusty Krab",
+          "Duelo definitivo de saltos de luz",
+          "Desafío del camión de bomberos"
+        ]
+      ],
+      [
+        "Rompecabezas",
+        [
+          "Turbo Tracks",
+          "LEGO City",
+          "Junkbot Undercover",
+          "Junkbot",
+          "World Builder 2"
+        ]
+      ],
+      [
+        "Exclusivo",
+        [
+          "LEGO Universe (beta)",
+          "Juegos de franquicia CITY"
+        ]
+      ]
+    ],
+    "peliculas": [
+      [
+        "¡LEGO® Club TV visita una reunión del Club LEGO!",
+        "movie1.png"
+      ],
+      [
+        "¡Vamos, MiniMan vamos!",
+        "movie2.png"
+      ],
+      [
+        "EXO-FORCE 2007: Batalla en la Ciudad Dorada",
+        "movie3.png"
+      ]
+    ],
+    "encuesta": {
+      "pregunta": "¿Cuál es tu juego favorito?",
+      "opciones": [
+        "Sesión de bolsitas de EXO-FORCE",
+        "BIONICLE Hotaki",
+        "Trincheras del Tesoro"
+      ]
+    }
+  },
+  "shop": {
+    "features": [
+      [
+        "¿Qué está de moda ahora? ¡",
+        "Descubre nuestros 25 productos más vendidos!"
+      ],
+      [
+        "Novedades: ¡",
+        "Compra los últimos sets de LEGO!"
+      ],
+      [
+        "¡Ofertas y descuentos",
+        "! ¡Ahorra hasta un 50% o más cada día!"
+      ],
+      [
+        "Las tarjetas de regalo",
+        "siempre son el regalo perfecto."
+      ],
+      [
+        "Catálogo en línea",
+        "¡Consulta nuestro catálogo en línea!"
+      ],
+      [
+        "Solicita un catálogo.",
+        ""
+      ]
+    ],
+    "productos": [
+      {
+        "id": "s1",
+        "nombre": "Space Truck Getaway",
+        "badge": "NEW!",
+        "precio": 29.99,
+        "nro": "5972",
+        "edades": "7-14 años",
+        "piezas": 282,
+        "img": "shop-p1.png"
+      },
+      {
+        "id": "s2",
+        "nombre": "Defensa del puente levadizo",
+        "badge": "NEW!",
+        "precio": 39.99,
+        "nro": "7079",
+        "edades": "7-14 años",
+        "piezas": 335,
+        "img": "shop-p2.png"
+      },
+      {
+        "id": "s3",
+        "nombre": "Tren de carga Deluxe",
+        "badge": "HARD TO FIND",
+        "precio": 149.99,
+        "nro": "7898",
+        "edades": "6-12 años",
+        "piezas": 856,
+        "img": "shop-p3.png"
+      },
+      {
+        "id": "s4",
+        "nombre": "Street Extreme",
+        "badge": "NEW!",
+        "precio": 69.99,
+        "nro": "8186",
+        "edades": "7-12 años",
+        "piezas": 757,
+        "img": "shop-p4.png"
+      },
+      {
+        "id": "s5",
+        "nombre": "Sistema de construcción de letras LEGO®",
+        "badge": "NEW!",
+        "precio": 19.99,
+        "nro": "852522",
+        "edades": "6+",
+        "piezas": 179,
+        "img": "shop-p5.png"
+      }
+    ],
+    "pie": [
+      [
+        "SERVICIO AL CLIENTE",
+        "Contáctanos",
+        "Tiendas LEGO",
+        "Índice del sitio de la tienda"
+      ],
+      [
+        "Política de precios",
+        "Política de devoluciones",
+        "Política de privacidad"
+      ],
+      [
+        "Envío y manipulación",
+        "Métodos de pago",
+        "Seguridad de compras"
+      ],
+      [
+        "Solicitar catálogo",
+        "Su satisfacción",
+        "Programa de afiliados",
+        "Calificaciones y reseñas de clientes"
+      ]
+    ],
+    "telefono": "¿Prefiere comprar por teléfono? En inglés, llame al 800-453-4652; en francés, llame al 877-518-5346.",
+    "legal": "LEGO, LEGOLAND, BELVILLE, BIONICLE, BLOCK-O-DILE, CLIKITS, DUPLO, EXO-FORCE, KNIGHTS KINGDOM, MINDSTORMS, QUATRO, ROBOTICS INVENTION SYSTEM son marcas comerciales del Grupo LEGO. © 2009 El Grupo LEGO. © 2009 Lucasfilm Ltd. & TM. Todos los derechos reservados. Debe tener 18 años o más para comprar en línea."
+  },
+  "playmenu": [
     [
-     "Home",
-     "v:padres"
+      "HOME",
+      "top"
     ],
     [
-     "Family Together",
-     ""
+      "GAMES",
+      "p-finder"
     ],
     [
-     "Child Development",
-     ""
+      "COMICS & MOVIES",
+      "p-movies"
     ],
     [
-     "Message Boards",
-     ""
+      "DOWNLOADS",
+      "info"
     ],
     [
-     "LEGO® & Society",
-     ""
+      "MESSAGE BOARDS",
+      "p-talk"
+    ],
+    [
+      "CLUB PAGE CENTRAL",
+      "p-mln"
+    ],
+    [
+      "LEGO CLUB",
+      "p-club"
     ]
-   ],
-   "edades": [
-    "Age: 0-2",
-    "Age: 3-4",
-    "Age: 5-6",
-    "Age: 7-8",
-    "Age: 9-11",
-    "Age: 12+"
-   ],
-   "logros": [
-    "Caminando: listos para explorar el mundo.",
-    "Deseos contradictorios: déjenme ir, no me dejen ir.",
-    "Creciente sentido de identidad: ¿qué me hace único y diferente?",
-    "Explorando la independencia: tómenme en serio, hay cosas que puedo hacer por mí mismo.",
-    "Buscando la lógica: aún gobernados por las apariencias.",
-    "Descifrando el mundo: ensayo y error, práctica y mental.",
-    "Fingiendo o imaginando: hablando conmigo mismo y teniendo monólogos colectivos."
-   ],
-   "compras": [
-    [
-     "3 placas de construcción DUPLO",
-     "2198",
-     "pa-prod1.png"
-    ],
-    [
-     "Pista curva DUPLO®",
-     "2735",
-     "pa-prod2.png"
-    ],
-    [
-     "Camión de basura",
-     "5637",
-     "pa-prod3.png"
-    ]
-   ],
-   "noticias": [
-    [
-     "29 de julio de 2009.",
-     "Presentación del experto del Instituto de Aprendizaje LEGO: Dr. Thomas Wolbers."
-    ],
-    [
-     "16 de julio de 2009",
-     "LEGOLAND WINDSOR: Venta de pases anuales para MERLIN"
-    ],
-    [
-     "2 de julio de 2009:",
-     "¡LEGO Games se lanza con Parents Portal!"
-    ]
-   ],
-   "foros": [
-    "MISIONES DE CALIFORNIA",
-    "¿PEGAMENTO LEGO?",
-    "INSTRUCCIONES DE EDIFICIO DE IMPRESIÓN...",
-    "CAMBIO DE DIRECCIÓN",
-    "3/3: IMPLICACIONES RACIALES DE...",
-    "2/3: IMPLICACIONES RACIALES DE...",
-    "1/3: IMPLICACIONES RACIALES DE...",
-    "CÓDIGO DEL CLUB: AGENTES",
-    "AYUDA PARA LA SUSCRIPCIÓN A LA REVISTA",
-    "SUBIENDO VIDEO A COOL CRE..."
-   ],
-   "pie": [
-    [
-     "CUSTOMER SERVICE",
-     [
-      "Contáctanos",
-      "Localizador de tiendas"
-     ]
-    ],
-    [
-     "ABOUT LEGO",
-     [
-      "La marca LEGO",
-      "Cronología LEGO",
-      "Perfil de la empresa",
-      "Responsabilidad corporativa"
-     ]
-    ]
-   ]
+  ],
+  "extras": {
+    "enlaces": {
+      "Atención al cliente": "servicio",
+      "Sobre nosotros": "nosotros",
+      "Padres": "padres",
+      "LEGOLAND": "legoland",
+      "Índice del sitio": "indice",
+      "Aviso legal": "aviso"
+    },
+    "servicio": {
+      "menu": [
+        [
+          "Inicio",
+          "v:servicio"
+        ],
+        [
+          "Instrucciones de construcción",
+          ""
+        ],
+        [
+          "Piezas de repuesto",
+          ""
+        ],
+        [
+          "Contáctanos",
+          ""
+        ],
+        [
+          "Temas de ayuda",
+          ""
+        ],
+        [
+          "Soporte para compras en línea",
+          ""
+        ],
+        [
+          "Suscripciones por correo electrónico",
+          ""
+        ],
+        [
+          "Localizador de tiendas",
+          ""
+        ],
+        [
+          "Retirada de productos",
+          ""
+        ],
+        [
+          "Encuesta",
+          ""
+        ]
+      ],
+      "tarjetas": [
+        [
+          "Piezas de repuesto",
+          "Solicite las piezas de repuesto que falten.",
+          "cs-repuesto.png"
+        ],
+        [
+          "Instrucciones de construcción",
+          "Descargue las instrucciones de construcción de reemplazo.",
+          "cs-instrucciones.png"
+        ],
+        [
+          "Temas de ayuda",
+          "Encuentre respuestas a las preguntas más frecuentes.",
+          "cs-ayuda.png"
+        ],
+        [
+          "Soporte para compras",
+          "Soporte para compradores en línea de LEGO.com.",
+          "cs-compras.png"
+        ]
+      ],
+      "contacto": [
+        [
+          "@",
+          "Correo electrónico"
+        ],
+        [
+          "☎",
+          "Teléfono"
+        ],
+        [
+          "✉",
+          "Escribir"
+        ]
+      ]
+    },
+    "nosotros": {
+      "menu": [
+        [
+          "Sobre nosotros",
+          "v:nosotros"
+        ],
+        [
+          "El Grupo LEGO",
+          ""
+        ],
+        [
+          "Juego para toda la vida",
+          ""
+        ],
+        [
+          "Datos y cifras",
+          ""
+        ],
+        [
+          "Responsabilidad Corporativa",
+          "v:aviso"
+        ],
+        [
+          "Sala de prensa",
+          ""
+        ],
+        [
+          "Visitas",
+          ""
+        ],
+        [
+          "Programas",
+          ""
+        ],
+        [
+          "Empleos",
+          ""
+        ],
+        [
+          "Versión danesa",
+          ""
+        ]
+      ]
+    },
+    "legoland": {
+      "parques": [
+        [
+          "DENMARK",
+          "LEGOLAND Billund",
+          "ll-park1.png",
+          "verde"
+        ],
+        [
+          "UNITED KINGDOM",
+          "LEGOLAND Windsor",
+          "ll-park2.png",
+          "rosa"
+        ],
+        [
+          "UNITED STATES",
+          "LEGOLAND California",
+          "ll-park3.png",
+          "azul"
+        ],
+        [
+          "GERMANY",
+          "LEGOLAND Deutschland",
+          "ll-park4.png",
+          "amarillo"
+        ],
+        [
+          "LEGOLAND Discovery Centre",
+          "LEGOLAND Discovery Centre",
+          "ll-park5.png",
+          "morado"
+        ]
+      ]
+    },
+    "indice": {
+      "columnas": [
+        [
+          {
+            "titulo": "Sobre nosotros",
+            "items": [
+              [
+                "Sobre nosotros",
+                "v:nosotros"
+              ],
+              [
+                "Marca",
+                ""
+              ],
+              [
+                "Eventos",
+                ""
+              ],
+              [
+                "Datos y cifras",
+                ""
+              ],
+              [
+                "Historial",
+                ""
+              ],
+              [
+                "Empleos y carreras",
+                ""
+              ],
+              [
+                "Aviso legal",
+                "v:aviso"
+              ],
+              [
+                "Juego para toda la vida",
+                ""
+              ],
+              [
+                "Comunicados de prensa",
+                ""
+              ],
+              [
+                "Política de privacidad",
+                ""
+              ],
+              [
+                "Juego serio",
+                ""
+              ],
+              [
+                "Servicio",
+                ""
+              ],
+              [
+                "Instituto de Aprendizaje",
+                "v:padres"
+              ]
+            ]
+          },
+          {
+            "titulo": "Educación",
+            "items": [
+              [
+                "Preescolar",
+                ""
+              ],
+              [
+                "Máquinas y mecanismos",
+                ""
+              ],
+              [
+                "LEGO Mindstorms para escuelas",
+                ""
+              ]
+            ]
+          },
+          {
+            "titulo": "Padres",
+            "items": [
+              [
+                "Productos por edad",
+                "v:padres"
+              ],
+              [
+                "LEGO Play Ideas",
+                ""
+              ],
+              [
+                "Características",
+                ""
+              ]
+            ]
+          }
+        ],
+        [
+          {
+            "titulo": "Productos",
+            "dos": true,
+            "items": [
+              [
+                "Agentes",
+                "p:agents"
+              ],
+              [
+                "Arquitectura",
+                "p:architecture"
+              ],
+              [
+                "BELVILLE",
+                "p:belville"
+              ],
+              [
+                "BIONICLE",
+                "p:bionicle"
+              ],
+              [
+                "Bob el Constructor",
+                "p:bob"
+              ],
+              [
+                "LADRILLOS Y MÁS",
+                "p:bricks"
+              ],
+              [
+                "CASTILLO",
+                "p:castle"
+              ],
+              [
+                "CIUDAD",
+                "p:city"
+              ],
+              [
+                "CREATOR",
+                "p:creator"
+              ],
+              [
+                "DUPLO",
+                "p:duplo"
+              ],
+              [
+                "EXOFORCE",
+                "p:exo-force"
+              ],
+              [
+                "FÁBRICA",
+                "p:factory"
+              ],
+              [
+                "INDIANA JONES",
+                "p:indiana-jones"
+              ],
+              [
+                "LEGO WEAR",
+                "p:lego-wear"
+              ],
+              [
+                "ESTILO DE VIDA",
+                "p:lifestyle"
+              ],
+              [
+                "MARSMISSION",
+                "p:mars"
+              ],
+              [
+                "MINDSTORMS",
+                "p:mindstorms"
+              ],
+              [
+                "PIRATAS",
+                "p:pirates"
+              ],
+              [
+                "Funciones de Power Functions",
+                "p:power-functions"
+              ],
+              [
+                "Power Miners",
+                "p:power-miners"
+              ],
+              [
+                "JUEGOS PREMIUM",
+                "p:premium-games"
+              ],
+              [
+                "CORREDORES",
+                "p:racers"
+              ],
+              [
+                "Espacio",
+                "p:space-police"
+              ],
+              [
+                "BOB ESPONJA",
+                "p:spongebob"
+              ],
+              [
+                "STAR WARS",
+                "p:star-wars"
+              ],
+              [
+                "TÉCNICA",
+                "p:technic"
+              ],
+              [
+                "Thomas y sus amigos",
+                "p:thomas"
+              ],
+              [
+                "UNIVERSO",
+                "p:universe"
+              ]
+            ]
+          }
+        ],
+        [
+          {
+            "titulo": "Estilo de vida",
+            "items": [
+              [
+                "Bolsas",
+                "p:lifestyle"
+              ],
+              [
+                "Libros",
+                "p:lifestyle"
+              ],
+              [
+                "Relojes",
+                "p:lifestyle"
+              ],
+              [
+                "Desgaste",
+                "p:lego-wear"
+              ]
+            ]
+          },
+          {
+            "titulo": "Reproducir",
+            "items": [
+              [
+                "Club LEGO",
+                "v:play"
+              ],
+              [
+                "Juegos",
+                "v:play"
+              ],
+              [
+                "Foros de mensajes",
+                "v:play"
+              ]
+            ]
+          },
+          {
+            "titulo": "LEGOLAND",
+            "items": [
+              [
+                "Parques LEGOLAND",
+                "v:legoland"
+              ]
+            ]
+          },
+          {
+            "titulo": "TIENDA",
+            "items": [
+              [
+                "Tienda LEGO en casa",
+                "v:shop"
+              ],
+              [
+                "Índice del sitio de la tienda LEGO",
+                "v:shop"
+              ],
+              [
+                "Tiendas LEGO",
+                ""
+              ]
+            ]
+          }
+        ]
+      ]
+    },
+    "padres": {
+      "menu": [
+        [
+          "Home",
+          "v:padres"
+        ],
+        [
+          "Family Together",
+          ""
+        ],
+        [
+          "Child Development",
+          ""
+        ],
+        [
+          "Message Boards",
+          ""
+        ],
+        [
+          "LEGO® & Society",
+          ""
+        ]
+      ],
+      "edades": [
+        "Age: 0-2",
+        "Age: 3-4",
+        "Age: 5-6",
+        "Age: 7-8",
+        "Age: 9-11",
+        "Age: 12+"
+      ],
+      "logros": [
+        "Caminando: listos para explorar el mundo.",
+        "Deseos contradictorios: déjenme ir, no me dejen ir.",
+        "Creciente sentido de identidad: ¿qué me hace único y diferente?",
+        "Explorando la independencia: tómenme en serio, hay cosas que puedo hacer por mí mismo.",
+        "Buscando la lógica: aún gobernados por las apariencias.",
+        "Descifrando el mundo: ensayo y error, práctica y mental.",
+        "Fingiendo o imaginando: hablando conmigo mismo y teniendo monólogos colectivos."
+      ],
+      "compras": [
+        [
+          "3 placas de construcción DUPLO",
+          "2198",
+          "pa-prod1.png"
+        ],
+        [
+          "Pista curva DUPLO®",
+          "2735",
+          "pa-prod2.png"
+        ],
+        [
+          "Camión de basura",
+          "5637",
+          "pa-prod3.png"
+        ]
+      ],
+      "noticias": [
+        [
+          "29 de julio de 2009.",
+          "Presentación del experto del Instituto de Aprendizaje LEGO: Dr. Thomas Wolbers."
+        ],
+        [
+          "16 de julio de 2009",
+          "LEGOLAND WINDSOR: Venta de pases anuales para MERLIN"
+        ],
+        [
+          "2 de julio de 2009:",
+          "¡LEGO Games se lanza con Parents Portal!"
+        ]
+      ],
+      "foros": [
+        "MISIONES DE CALIFORNIA",
+        "¿PEGAMENTO LEGO?",
+        "INSTRUCCIONES DE EDIFICIO DE IMPRESIÓN...",
+        "CAMBIO DE DIRECCIÓN",
+        "3/3: IMPLICACIONES RACIALES DE...",
+        "2/3: IMPLICACIONES RACIALES DE...",
+        "1/3: IMPLICACIONES RACIALES DE...",
+        "CÓDIGO DEL CLUB: AGENTES",
+        "AYUDA PARA LA SUSCRIPCIÓN A LA REVISTA",
+        "SUBIENDO VIDEO A COOL CRE..."
+      ],
+      "pie": [
+        [
+          "CUSTOMER SERVICE",
+          [
+            "Contáctanos",
+            "Localizador de tiendas"
+          ]
+        ],
+        [
+          "ABOUT LEGO",
+          [
+            "La marca LEGO",
+            "Cronología LEGO",
+            "Perfil de la empresa",
+            "Responsabilidad corporativa"
+          ]
+        ]
+      ]
+    },
+    "aviso": {
+      "titulo": "Legal Notice",
+      "enlaces": [
+        "Lea nuestra Política de Privacidad",
+        "Lea sobre Fairplay"
+      ],
+      "submenu": [
+        [
+          "Calidad y seguridad del producto",
+          "",
+          false
+        ],
+        [
+          "Políticas corporativas",
+          "",
+          true
+        ],
+        [
+          "Código de conducta",
+          "",
+          true
+        ],
+        [
+          "Pacto Mundial",
+          "",
+          false
+        ],
+        [
+          "Caridad",
+          "",
+          false
+        ],
+        [
+          "Seguridad de la carga",
+          "",
+          false
+        ],
+        [
+          "Aviso legal",
+          "v:aviso",
+          false
+        ]
+      ],
+      "intro": [
+        "Lea atentamente estos Términos y Condiciones antes de usar el Sitio. Al usar este Sitio, usted manifiesta su consentimiento a estos Términos y Condiciones. Si no está de acuerdo con los Términos, no use el Sitio.",
+        "El Sitio es propiedad de LEGO A/S y está operado por esta, una corporación constituida bajo las leyes de Dinamarca, con su oficina principal en Dinamarca. LEGO A/S mantiene el Sitio solo para su entretenimiento e información personal. Siéntase libre de navegar por el Sitio. Puede descargar el material que se muestra en el Sitio solo para uso personal doméstico no comercial, siempre que mantenga intactos todos los avisos de derechos de autor, marcas registradas y otros avisos de propiedad. Sin embargo, no puede copiar, reproducir, republicar, cargar, publicar, transmitir o distribuir de ninguna manera el contenido de este Sitio, incluidos el texto, las imágenes, el audio y el video para fines públicos o comerciales, sin el permiso por escrito de LEGO A/S."
+      ],
+      "subtitulo": "Términos y Condiciones",
+      "terminos": [
+        "1. Debe asumir que todo lo que ve o lee en este Sitio está protegido por derechos de autor a menos que se indique lo contrario y solo puede usarse de acuerdo con estos Términos y Condiciones. LEGO A/S no garantiza ni declara que su uso de los materiales mostrados en este Sitio no infrinja los derechos de terceros que no sean propiedad de LEGO A/S ni estén afiliados a ella. Las imágenes son propiedad de LEGO A/S o se utilizan con su permiso. El uso de estas imágenes por usted, o por cualquier otra persona autorizada por usted, está prohibido a menos que lo permitan específicamente estos Términos y Condiciones. Cualquier uso no autorizado de las imágenes puede infringir las leyes de derechos de autor, las leyes de marcas registradas, las leyes de privacidad y publicidad, y las regulaciones y estatutos de comunicaciones.",
+        "2. LEGO A/S realiza esfuerzos razonables para incluir información precisa y actualizada en el Sitio. Sin embargo, LEGO A/S no ofrece garantías ni declaraciones sobre la exactitud de la información. LEGO A/S no asume ninguna responsabilidad por errores u omisiones en el contenido de este Sitio.",
+        "3. Además, su uso y navegación en este Sitio son bajo su propio riesgo. Ni LEGO A/S ni ninguna otra parte involucrada en la creación, producción o entrega del Sitio es responsable de ningún daño directo, indirecto, incidental, consecuencial o punitivo que surja de su acceso o uso del Sitio. Sin limitar lo anterior, todo en el Sitio se le proporciona \"TAL CUAL\" SIN GARANTÍA DE NINGÚN TIPO, NI EXPRESA NI IMPLÍCITA, INCLUIDAS, PERO SIN LIMITARSE A, LAS GARANTÍAS IMPLÍCITAS DE COMERCIABILIDAD, IDONEIDAD PARA UN FIN PARTICULAR Y DE ACUERDO. PROPÓSITO PARTICULAR O NO INFRACCIÓN. Tenga en cuenta que algunas jurisdicciones pueden no permitir la exclusión de garantías implícitas, por lo que algunas de las exclusiones anteriores pueden no aplicarse a usted. Consulte sus leyes locales para conocer las restricciones o limitaciones relativas a la exclusión de garantías implícitas. LEGO A/S tampoco asume ninguna responsabilidad ni será responsable de ningún daño o virus que pueda infectar su equipo informático u otra propiedad debido a su acceso, uso o navegación en el Sitio o su descarga de cualquier material, dato, texto, imagen, vídeo o audio del Sitio.",
+        "4. Cualquier comunicación o material que transmita al Sitio por correo electrónico o de otro modo, incluidos datos, preguntas, comentarios, sugerencias o similares, es y será tratado como no confidencial y no propietario. Todo lo que transmita o publique podrá ser utilizado por LEGO A/S o sus afiliados para cualquier propósito, incluidos, entre otros, la reproducción, divulgación, transmisión, publicación, difusión y publicación. Además, LEGO A/S tiene la libertad de utilizar cualquier idea, concepto, conocimiento o técnica contenida en cualquier comunicación que usted envíe al Sitio para cualquier propósito, incluyendo, entre otros, el desarrollo, la fabricación y la comercialización de productos que utilicen dicha información.",
+        "5. Las marcas comerciales y los logotipos que se muestran en el Sitio son marcas comerciales del Grupo LEGO. Nada de lo contenido en el Sitio debe interpretarse como una concesión, implícita o de otro modo, de ninguna licencia o derecho para usar cualquier marca comercial que se muestre en el Sitio sin el permiso por escrito del Grupo LEGO o del tercero que pueda ser propietario de las marcas comerciales que se muestran en el Sitio. Respecto al uso de las marcas comerciales, consulte Derechos de propiedad intelectual.",
+        "6. El Grupo LEGO no ha revisado todos los sitios web vinculados al Sitio y no es responsable del contenido de ninguna página externa ni de ningún otro sitio web vinculado al Sitio. El acceso a cualquier otra página externa o a otros sitios web es bajo su propio riesgo.",
+        "7. Este Sitio puede contener enlaces a otros sitios web operados por terceros que no sean LEGO. Dichos enlaces se proporcionan únicamente para su conveniencia. LEGO no controla dichos sitios web ni se responsabiliza de su contenido. El hecho de que este sitio contenga enlaces a otros sitios no significa que LEGO los apruebe, respalde o recomiende, ni implica ninguna relación con sus operadores. LEGO declina toda garantía, expresa o implícita, en cuanto a la exactitud, legalidad, fiabilidad o validez de cualquier contenido en cualquier otro sitio y declina toda responsabilidad por cualquier pérdida, lesión, reclamación, responsabilidad o daño de cualquier tipo que resulte de cualquier sitio web de terceros o contenido en los mismos al que se acceda directa o indirectamente a través de enlaces en este Sitio.",
+        "8. El Grupo LEGO puede revisar estos Términos y Condiciones en cualquier momento actualizando esta publicación. Usted queda sujeto a dichas revisiones y, por lo tanto, debe visitar periódicamente esta página para revisar los Términos y Condiciones vigentes a los que está sujeto."
+      ],
+      "cierre": "¡Juega bien!",
+      "copyright": [
+        "© 1999 El Grupo LEGO.",
+        "TM y ® indican marcas comerciales del Grupo LEGO."
+      ]
+    }
   }
- }
 }

@@ -305,6 +305,78 @@
         </div>
       </main>
 
+      <!-- ================= INICIAR SESION ================= -->
+      <main id="vista-login" class="vista">
+        <div class="lg">
+          <div class="lg-caja">
+            <div class="lg-cuerpo">
+              <img class="lg-fig" src="imagenes/login-minifig.png" alt="Minifigura saludando" />
+              <form id="form-login" class="lg-form" autocomplete="off">
+                <h2><i></i>Sign In</h2>
+                <label for="lg-user">Nombre de usuario:</label>
+                <input type="text" id="lg-user" />
+                <label for="lg-pass">Contraseña:</label>
+                <input type="password" id="lg-pass" />
+                <button type="submit" class="lg-btn">INICIAR SESIÓN</button>
+                <p id="lg-error" class="lg-error"></p>
+                <label class="lg-check"><input type="checkbox" id="lg-mantener" /><span>Mantén mi sesión iniciada en mi cuenta LEGO ID en este ordenador hasta que cierre sesión.<br /><a onclick="abrirInfo('Más información')">Más información.</a></span></label>
+                <p class="lg-olvido">¿Olvidaste tu contraseña? Escribe tu nombre de usuario arriba y <a onclick="olvidoPass()">haz clic aquí.</a></p>
+                <p class="lg-olvido">¿Olvidaste tu nombre de usuario?<br /><a onclick="abrirInfo('Recuperar nombre de usuario')">Haz clic aquí.</a></p>
+              </form>
+            </div>
+            <div class="lg-nuevo">
+              <span class="nu">New User ?</span>
+              <button class="lg-reg" onclick="abrirRegistro()">REGÍSTRATE AHORA</button>
+              <a class="lg-help" onclick="abrirInfo('Help')">HELP <b>?</b></a>
+            </div>
+          </div>
+          <div id="lg-pie" class="lg-pie"></div>
+        </div>
+      </main>
+
+      <!-- ================= REGISTRO ================= -->
+      <main id="vista-registro" class="vista">
+        <div class="lg rg">
+          <div class="lg-caja rg-caja">
+            <img class="rg-fig" src="imagenes/login-minifig.png" alt="Minifigura saludando" />
+            <form id="form-registro" class="rg-form" autocomplete="off" novalidate>
+              <h2><i></i>Sign Up</h2>
+              <div class="rg-fila"><label for="rg-user">Nombre de usuario:</label><input type="text" id="rg-user" maxlength="20" /></div>
+              <div class="rg-fila">
+                <label for="rg-pass">Contraseña:</label><input type="password" id="rg-pass" />
+                <div class="rg-seg"><small>Seguridad de la contraseña</small><div class="rg-barra"><span id="rg-nivel"></span></div></div>
+              </div>
+              <div class="rg-fila"><label for="rg-pass2">Vuelva a escribir la contraseña:</label><input type="password" id="rg-pass2" /></div>
+              <div class="rg-fila rg-linea"><label>Fecha de nacimiento:</label>
+                <div class="rg-fecha"><select id="rg-dia" aria-label="Día"></select><select id="rg-mes" aria-label="Mes"></select><select id="rg-anio" aria-label="Año"></select></div>
+              </div>
+              <div class="rg-fila rg-linea rg-terminos">
+                <label class="rg-check"><input type="checkbox" id="rg-acepto" /><span>He leído y acepto los <a onclick="ir('aviso')">TÉRMINOS DE SERVICIO de la cuenta LEGO ID.</a></span></label>
+              </div>
+              <p id="rg-error" class="lg-error"></p>
+              <div class="rg-fila rg-enviar"><button type="submit" class="lg-btn">ENVIAR</button></div>
+              <div class="rg-fila rg-linea rg-ayuda"><a class="lg-help" onclick="abrirInfo('Help')">HELP <b>?</b></a></div>
+            </form>
+          </div>
+          <div id="rg-pie" class="lg-pie"></div>
+        </div>
+      </main>
+
+      <!-- ================= AVISO LEGAL ================= -->
+      <main id="vista-aviso" class="vista">
+        <div class="ab av">
+          <img class="ab-titulo" src="imagenes/about-titulo.png" alt="About Us - Corporate Information" />
+          <div class="ab-cuerpo">
+            <ul id="av-menu" class="ab-menu"></ul>
+            <div class="ab-centro av-centro">
+              <img class="av-foto" src="imagenes/aviso-nina.png" alt="Niña sonriendo" />
+              <h1 id="av-titulo"></h1>
+              <div id="av-texto" class="av-texto"></div>
+            </div>
+          </div>
+        </div>
+      </main>
+
       <footer class="footer">
         <img class="minilogo" src="imagenes/mini-logo.png" alt="LEGO" />
         <nav id="fnav"></nav>
